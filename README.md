@@ -1,11 +1,19 @@
 # 快速回复（Quick Reply）
 
+> 作者：**lzlrt** · 仓库：https://github.com/lzlrt/gugu-quick-reply · 许可：MIT
+
 给「咕咕宇宙 / 斗罗宇宙」独立版用的第三方酒馆拓展：在输入框一行加一个 ⚡，点开是两栏快捷菜单。
+
+## 下载
+
+直接下：https://github.com/lzlrt/gugu-quick-reply/releases/latest
+
+或本仓库 `dist/快速回复-拓展-v2.4.0.zip`。
 
 ## 安装
 
 1. App → 顶部「拓展程序」→「导入文件」
-2. 选 `快速回复-拓展-v2.3.1.zip`
+2. 选 `快速回复-拓展-v2.4.0.zip`
 3. 装好后刷新页面 / 重进 App（拓展在启动时加载）
 4. 输入框左边出现 ⚡：点=开菜单，长按=管理
 

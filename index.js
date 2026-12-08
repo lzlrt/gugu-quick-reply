@@ -2,6 +2,7 @@
  * 快速回复 · 咕咕宇宙 / 斗罗宇宙 独立版拓展
  * 在输入框上方加一条可自定义的快捷回复栏：点一下填入/发送，长按编辑。
  * 数据存在 localStorage，可导出/导入 JSON。
+ * 作者：lzlrt · https://github.com/lzlrt/gugu-quick-reply
  */
 (function () {
   'use strict';
