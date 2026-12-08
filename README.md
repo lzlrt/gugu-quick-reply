@@ -6,7 +6,7 @@
 
 ## 下载
 
-直接下：https://github.com/lzlrt/gugu-quick-reply/releases/latest
+直接下：https://github.com/lzlrt/gugu-quick-reply/releases/latest （文件名 `quick-reply-v2.4.0.zip`）
 
 或本仓库 `dist/快速回复-拓展-v2.4.0.zip`。
 
